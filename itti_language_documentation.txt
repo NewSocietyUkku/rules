@@ -1,0 +1,3509 @@
+itti Language Documentation
+===========================
+
+Reference text
+
+CONTENTS
+--------
+00pronunciationOfSounds.txt
+0AddingFocusToAWord.txt
+1definingSounds.txt
+2pronounSounds.txt
+3suffixSounds.txt
+4wordForms.txt
+5wordTenses.txt
+6wordStress.txt
+7endingSentences.txt
+8numbers.txt
+9convertingSpanishToItti.txt
+10decreasingSyllables.txt
+11scriptOfLang.txt
+12convertingTheScriptToComputerLang.txt
+13numberDirections.txt
+14wordsMoreThan4Syllables.txt
+15mixingWithNativeLang.txt
+16pronounSoundsAfterStart.txt
+17removingDefiningSounds.txt
+
+
+---------------------------
+
+Stagement sounds
+k/t/m/n
+
+k is like 'kilo' in English.
+
+f is like 'Freddy' in English.
+n is said like 'november' in English.
+
+p is said like 'peter' in English.
+
+Bridging sounds
+u is said like 'blue' in English.
+o is said like 'orange' in English.
+
+e is said like 'egg' in English.
+
+a is said like 'ugly' in English.
+i is said like 'bit' in English.
+
+Hidden sounds
+r is said like 'red' in English.
+
+l is said like 'lion' in English.
+
+rr is said like 'water' in English.
+
+(It is optional to keep it as a rolled R if speakers find that easier, but the official way is with a 'w'.)
+
+Suffix sounds
+y is said like 'yankee' in English.
+
+Defining sounds
+t is said like 'tango' in English.
+
+g is said like 'golf' in English.
+
+
+============================================================
+
+
+0AddingFocusToAWord.txt
+-----------------------
+
+If you add 'yi-pas' to a word, it makes the focus of the sentence.
+
+can vs yi-pas can
+
+black(yi-pas) cat = the cat is black
+
+
+============================================================
+
+
+1definingSounds.txt
+-------------------
+The Defining Sounds
+
+(Keep in mind that whether it is gu, gi, etc. is determined purely by the pronoun attached to the word.)
+
+1.
+gif
+tells the relationship of one object to another (e.g. above, in front of, etc.)
+
+2.
+gin
+the state or its government (e.g. Germany went to war with France)
+
+3.
+gip
+the land (physical land owned by the government), e.g. Africa, Europe, etc.
+
+4.
+Gik
+land controlled by the state
+(e.g. if you say France with this defining sound, you mean the physical land owned by the French government rather than France as a geographic region)
+
+5.
+tif
+names of animals and body parts
+(used also for things derived from that, e.g. food from a plant or wood from a tree)
+
+6.
+tin
+if the thing describes time, weight, size, or quantity
+
+e.g. day, month, kilogram, etc.
+
+7.
+tip
+all others
+
+8.
+tik
+emotions
+(remember that it is not "I love you" but "I feel love because of you")
+
+beity is an emotion. Something isn't beautiful; rather, it is a feeling you get when you see something beautiful.
+
+9.
+dif
+names that have been converted to Itti
+
+10.
+din
+the sound used to show the ender 
+
+11.
+dip
+words used from other languages: names (e.g. Lili, Fanta, etc.)
+
+12.
+dik
+words taken from other languages
+e.g. if you want to say Hund, the German word for dog, in Itti, you'd say dik hund din
+
+13.
+bif
+onomatopoeia (e.g. ring ring for cellphone)
+
+14.
+bin
+word to show ender for 'b' defining sounds shown below
+
+15.
+bip (but used only when mixing with your own native language) [see section 15]
+words used from other languages: names (e.g. Lili, Fanta, etc.)
+
+16.
+bik (but used only when mixing with your own native language) [see section 15]
+words taken from other languages
+
+
+============================================================
+
+
+2pronounSounds.txt
+------------------
+
+Pronoun sounds are made by vowels found in the defining sound. The defining sound 'gi' is used because it is added to the end of a word if more than one pronoun sound is needed in a word, or after a suffix sound.
+
+1.
+
+gi
+Neutral, no pronoun sound
+
+2.
+
+gu
+I/myself
+
+3.
+
+go
+you (individual)
+
+4.
+
+ge
+us (excluding you)
+
+5.
+
+ga
+him/her
+
+6.
+
+gis
+it (for non-living things)
+
+7.
+
+gus (plural of it, for non-living things)
+
+8.
+
+gos
+you all (plural)
+
+9.
+
+ges
+us (including you)
+
+10.
+
+gas
+them
+
+
+============================================================
+
+
+3suffixSounds.txt
+-----------------
+
+You need to add more suffix sounds as you practice converting the language, to see what suffix sounds are needed and what are not.
+
+0.
+yes
+this defining sound shows that a sentence has ended.
+
+00.
+yi, yu, ye, yo, ya (used to show the end of a sentence, e.g. yi-yi OR can-ya; or used just to add an extra syllable to apply the rule that all words need to have an even number of syllables)
+
+1.
+yif
+possible/conceived of
+
+2.
+yifs
+con/with/have (in the sense of using)
+e.g.
+I eat food with chopsticks
+I am using the chopsticks to eat food
+or
+I am happy with you
+I am using you to become happy (this is different from because)
+
+3.
+yip
+something is yours as in you are currently using it (e.g. using a ladder for a day before returning)
+
+4.
+yips
+something is not yours (e.g. but belongs to the bank); use this as "mine" but with yins = mine
+
+5.
+yun
+being part of something or being there (e.g. my company)
+
+6.
+yuns
+shows a relationship
+e.g. my other, son, etc.
+
+7.
+yuk
+being born in
+(e.g. German because you were born in Germany, or a cellphone is Korean because it was made in Korea)
+
+8.
+yuks
+shows a history relationship, a relationship created due to having a shared history
+e.g. I'm English because I lived in England before
+
+9.
+yerf
+prevent/save
+
+10.
+yerfs
+responsible for/because of
+
+11.
+yerp
+implying something
+
+12.
+yerps
+(not)
+
+13.
+yorn
+-er (e.g. bigger)
+
+14.
+yorns
+most
+
+15.
+york
+long extent
+
+16.
+yorks
+short extent
+
+17.
+yalf
+compliment
+
+18.
+yalfs
+insult
+
+19.
+yaln
+change from
+
+20.
+yalns
+change to
+
+21.
+yus-fuf
+information is gathered first-hand (e.g. I saw the ball myself)
+
+22.
+yus-nun
+information gathered is second-hand [got it from someone who got it first-hand]
+
+23.
+yus-pen
+information gathered is tertiary-hand [not gathered second-hand or first-hand]
+
+24.
+yus-kef
+information gathered is either second-hand or tertiary-hand
+
+25.
+yus
+since you always use the male form and it is gender-neutral, you never translate, for example, 'madre' but only translate 'padre'
+
+since padre is both mother and father, you use yus to specify that it is female
+
+tif-kak: fak--re = parent
+tif-kak: fak--re:: yus = female
+
+26.
+yus-sus
+this specifies that it is male
+e.g.
+tif-kak: fak--re = parent
+tif-kak: fak--re:: yus-sus = male
+
+27.
+yas-kres
+in general or generally
+
+28.
+yi-pas
+shows that something is the focus of the sentence
+
+29.
+yos
+to ask a question
+
+30.
+yos-kan
+(rhetorical)
+
+31.
+yos-ro
+why
+e.g.
+yos-kran (rhetorical why)
+
+32.
+yos-le
+when
+yos-klen (rhetorical when)
+
+33.
+yos-wu
+where
+
+34.
+yos-lal
+how
+
+35.
+yos-pep
+asking, but if you say no it is okay if you do not give an answer
+
+36.
+yos-tuk
+demanding an answer from the person
+
+
+============================================================
+
+
+4wordForms.txt
+--------------
+
+There are 5 word forms.
+
+If you want to describe a cat as having a slightly black colour, the words cat and black are said in the first form, and the second form is given to the word 'slightly' after 'black' to show it is describing a specific quality of the blackness and not the sentence as a whole.
+
+e.g.
+black[1]slightly[2]cat[1]
+
+There are 5 levels to this, and if you want to describe something further than the 4th level, you need a new word and start again at the first level.
+
+The defining sounds show you what word form it is.
+
+1.
+
+1st word form
+gif
+
+2.
+
+2nd word form
+glif
+
+3.
+
+3rd word form
+grif
+
+4.
+
+4th word form
+gilf
+
+5.
+
+5th word form
+grilf
+
+
+============================================================
+
+
+5wordTenses.txt
+---------------
+
+To add a tense to a word, you simply add a stagement sound to the end of a word.
+
+1.
+
+word-f
+(future tense)
+
+2.
+
+n
+word-n
+(past tense)
+
+3.
+
+word-k
+(present tense)
+
+4.
+
+word-prr
+(habitual tense)
+
+By default, none of these tenses above need to be added to a word if the user feels no need to add them.
+
+However, the itti language makes a distinction between 'I am currently doing something', 'I was just about to', and 'I just finished'. The speaker has to choose one of these forms, and the forms are shown inside the defining sound.
+
+The 3 forms are shown below.
+
+1.
+
+gif (busy happening, e.g. I am killing the man)
+
+2.
+
+gif-t, tif-t [please note that this does not change the tense of the word (e.g. future tense, past tense, etc.), as 'if' is found at the start of the word as opposed to the end of the word]
+has just been completed, e.g. I just finished killing the man / I have just killed the man
+
+3.
+
+gif-it OR tim-it (always the same bridging sound for both syllables)
+was just about to do something
+e.g. I was just about to kill him
+
+
+============================================================
+
+
+6wordStress.txt
+---------------
+
+All words in itti need to have an even number of syllables (e.g. 2, 4, 6, 8, 10, etc.).
+
+This number changes by adding suffix sounds, etc.
+
+If the number of syllables is an odd number (e.g. 1, 3, 5, 7, etc.), it needs to add an extension at the end to make it even.
+
+e.g.
+
+ti-ko: fon
+(chicken)
+
+cannot be said and needs to change to something like
+
+ti-ko: fon--ya
+
+The way stress is assigned is as follows:
+
+1.
+
+first syllable stressed
+
+2.
+
+second syllable unstressed
+
+3.
+
+third syllable unstressed
+
+4.
+
+fourth syllable stressed
+
+and then it repeats again after that, with the 5th syllable acting as syllable 1, the 7th syllable as the 2nd, etc.
+
+Since word stress doesn't change the meaning of the word, what counts as stress is flexible.
+
+A speaker can use whatever they feel comfortable with, whether that be like a Proto-Indo stress or a tonal change, etc.
+
+
+============================================================
+
+
+7endingSentences.txt
+--------------------
+
+In itti, to show the end of a sentence, you have two separate methods.
+
+1.
+
+To use the 'yes' suffix sound that is added to the end of a word to show that the sentence has finished
+
+2.
+
+To add a ya/yo/yu/ye/yi when it is the same as the last bridging sound of the last syllable in a word
+
+e.g.
+pi-kek: llo--yo (the o sounds are the same for 'llo' and 'yo')
+
+
+============================================================
+
+
+8numbers.txt
+------------
+
+The itti language uses a base 900 number system.
+
+However, in reality, this is done with a base 30 number system, where two 30 numbers are combined to get 900.
+
+In reality, a speaker of the new language can easily keep combining these to extend the base of the number system to get higher and higher bases (but 900 is the default assumed number system).
+
+For example, 30 times 30 times 30 = 27 000 (which is the number system when three 30 values are used as one value).
+
+If you wanted a 2600, you just removed the last 100 digits. Therefore, the language allows you to work with any base number system.
+
+The way numbers are shown is that the syllable starts with a click sound (any click sound will do, as the language is flexible; this is how you show a number).
+
+After the click sound is a bridging sound or an n followed by a bridging sound. The n is optional if the speaker feels it is easier to speak that way.
+
+e.g.
+
+click + 'at' vs click + 'nat'
+
+The way you would distinguish 11 (901) vs 1-1 (31) is by separating the syllable into two:
+
+click + new syllable + 'nat' = 901
+click + 'nat' = 31
+
+The way you distinguish 3, 4 from 34 is simple: you just add a double click.
+
+click+of click+new syllable click+af
+
+3, 4
+
+The numbers are shown below.
+
+click+uf=1
+click+ef=2
+click+of=3
+click+af=4
+click+if=5
+
+click+ufs=6
+click+efs=7
+click+ofs=8
+click+afs=9
+click+ifs=10
+
+click+un=11
+click+en=12
+click+on=13
+click+an=14
+click+in=15
+
+click+uns=16
+click+ens=17
+click+ons=18
+click+ans=19
+click+ins=20
+
+click+up=21
+click+ep=22
+click+op=23
+click+ap=24
+click+ip=25
+
+click+ups=26
+click+eps=27
+click+ops=28
+click+aps=29
+click+ips=0
+
+You add, multiply, power of, etc. L to get plus.
+e.g.
+click+aps click+uLf click+aps
+29+29
+
+click+aps click+eLf click+aps
+29*29
+
+click+aps click+oLf click+aps
+29 to the power of 29
+
+Negatives are shown with an r.
+
+You add, multiply, power of, etc. an r.
+e.g.
+click+aps click+urf click+aps
+29-29
+
+click+aps click+erf click+aps
+29/29
+
+click+aps click+orf click+aps
+29 to the square, cube, etc. of 29
+
+= is said by positive to zero
+click+iLts
+
+zequals (more or less) is two equals put together
+click+iLts click+iLts
+
+To show a number is negative, you simply add a zero negative to the end of a number.
+
+e.g.
+click+aps click+ips
+negative 29
+
+10/2=5 — this is the assumed order, but if you put the negative twice, the order changes to 2//10=5.
+
+e.g.
+
+click+ef click+erf click+erf click+ilps click+ifs
+
+Lastly, like how you can use x, y, z in English as substitute variables, so too does this language have variables inside speech.
+
+click+up=a
+click+ep=b
+click+op=c
+click+ap=d
+click+ip=e
+
+click+ups=f
+click+eps=g
+click+ops=h
+click+aps=i
+click+ips=j
+
+e.g.
+a=2*j
+
+click+up click+ilps click+elf click+elf click+ips
+
+Syllable stress rules and dealing with numbers: you can stress and non-stress whichever syllables you want as a speaker.
+
+If you want to describe a number with a word form, just place the word form and the number directly after it (it is obvious that it is not a new word because no word can only have a defining sound).
+
+e.g.
+gri click+'un'
+
+Numbers can also be translated directly from Spanish into the new language
+e.g. uno, etc.
+
+Please see section 9 for further details on how this process works.
+
+
+============================================================
+
+
+9convertingSpanishToItti.txt
+----------------------------
+
+To convert a Spanish word to itti, you need to understand the following:
+
+1.
+
+All syllables are translated as is by translating the bridging sound, stagement sound and hidden sound. If you have a diphthong, an extra syllable is added, or if you have 2 consonants, then an extra syllable is added.
+
+The vowel stays the same for each syllable made.
+
+e.g.
+trampa = tram-pa
+
+but tram has 2 consonants, so it changes to tra-am-pa.
+
+io = i-o
+
+2.
+
+All vowels (bridging sounds) in the word stay the same, as well as all l/r sounds.
+
+e.g.
+trampa
+therefore ra-a:a stays the same
+
+3.
+
+Double r sound (remember it is about the sound, not the spelling; this rule applies to words like rapido because it is pronounced as rrapido) is said like w.
+
+If you have a syllable where it appears after the bridging sound, then it is removed entirely.
+
+pe-rro is allowed (pe-rro)
+but perr-tra changes to pe-tra as it cannot appear after the bridging sound inside a syllable.
+
+[something to keep in mind, unlike the others above, e.g. n, k, ll, etc.: r, l and rr do not get converted when in the new language. Instead, they stay in the same place in the syllable. For example, 'perro' changes to 'pi-kek: RRo-ya', 'pi-kek: LLo-ya'. Notice that the syllable 'rro' in 'pe-rro' stays the same in 'pi-kek: rro-ya', the 'rro' sound.]
+
+4. ll becomes e
+   llama = [e]ama
+
+5. Spanish n becomes h
+   niña = niha
+
+6. All h is removed from a word
+
+   hablar = ablar
+
+   Always take the standard version of a word (a verb)
+   e.g. hablar and not hablamos
+   (a hablar)
+
+7.
+Change 'ch' to 'a'
+e.g.
+chico = aico
+
+(this is the same concept as ll to e; since bridging sounds do not get converted, there is no risk of confusion)
+
+8.
+Because R/L are not removed, they can be removed and the list of numbers can be shrunk from 26 to 24 letters.
+
+The last two letters of the alphabet are changed to L and R.
+
+y = L
+z = R
+
+9.
+Only words that you can grammatically say 'un/una/el/la' or 'mi' with are allowed to be converted.
+
+e.g.
+'mi agua' is grammatically correct; 'un mes' is grammatically correct
+
+'mi hablando' — wrong grammar
+'el hablando' — wrong grammar
+therefore you cannot convert the word hablando into itti
+
+Below is a system to convert words. Each word is converted based on the alphabet and then a value is added in.
+e.g.
+m + bridging sound + m = 1
+
+Below is a complete list as well as the translation of trampa:
+tra-am-pa (tip defining sound because trampa is something intangible)
+
+t = 20 = ka
+m = 13 = fak
+p = 16 = kak
+
+therefore trampa is def sound + ko + fok + kok
+therefore it is
+
+tip-kra: fak--kak
+
+Notice that 'fa' and 'af' are represented in exactly the same way in itti.
+
+The full list to convert is below (try to create an HTML program that will convert all this for you more quickly than using the list. Also notice that because vowels aren't removed, you will never need to convert them to numbers, so some of this list is not used).
+
+(Please keep in mind that the bridging sound 'vowel' changes to match whatever it is in the Spanish word.)
+
+1.
+fof:
+a
+
+2.
+nof:
+
+3.
+pof
+c
+
+4.
+kof:
+d
+
+5.
+fon:
+e
+
+6.
+non:
+f
+
+7.
+pon:
+g
+
+8.
+kon:
+h
+
+9.
+fop:
+i
+
+10.
+nop:
+j
+
+11.
+pop:
+k
+
+12.
+kop:
+l
+
+13.
+fok:
+m
+
+14.
+nok:
+n
+
+15.
+pok:
+o
+
+16.
+kok:
+p
+
+17.
+fo:
+q
+
+18.
+no:
+r
+
+19.
+po:
+s
+
+20.
+ko:
+t
+
+21.
+of:
+u
+
+22.
+on:
+v
+
+23.
+op:
+w
+
+24.
+ok:
+x
+
+
+============================================================
+
+
+10decreasingSyllables.txt
+-------------------------
+
+When speaking, many syllables can make speaking longer. For this reason, words can be shortened as the defining sound helps to identify the word.
+
+e.g. trampa
+=
+tip-kra: fak-kak
+
+If a word uses 's' at the start of the syllable, then it means it's been shortened.
+
+e.g.
+tips-kra = shortened version, and the 's' in 'tips' lets you know it's shortened.
+
+Therefore you don't need an extra sound for rhythm balance because you can always shorten this to 2 syllables.
+
+e.g.
+
+tips-yak
+
+Now the tips-kra changes to tips as an extra syllable is added to yak.
+
+This is for if the syllables removed are two. If you are removing only one syllable, then you add s at the start of the word.
+
+e.g.
+stik-fan
+stik-fan: ton-ye
+
+Words are always shortened to even syllables.
+
+e.g.
+a 4-syllable word will be shortened to 2 syllables, and a 3 to 2 syllables.
+
+If you add in an extra sound such as yak, then it always shows to the full extent.
+e.g. the 3-letter word shortened will stay 3 syllables
+e.g. gut-kra-tan = guts-kra
+and guts-kra + yun = gut-kra-tan-yun
+
+The same concept applies to 4 syllables, which are normally 2. If you add another sound such as yen, it becomes 3 syllables plus the sound (the rule is simple: if a shortened sound has another sound, it needs to add an extra syllable; it always adds one that shows more of the original Spanish word).
+
+
+============================================================
+
+
+11scriptOfLang.txt
+------------------
+
+One can choose to download this document or view it directly via the website. If one chooses to download this document, it is recommended that you use a browser to open this document, as it contains ASCII art (art made using only characters from the keyboard) to show how the script of itti looks.
+
+It is recommended that you read this document via your browser, as some browsers allow you to easily see ASCII art without weird formatting ruining the project.
+
+Brave works perfectly on my Android phone. Should you encounter problems with the Brave browser, please inform the author of this document so that changes can be made to it.
+
+Chrome is OK but does deform the characters a little, and this makes it hard to read.
+
+Otherwise you can test other browsers and inform me which ones work. If you are viewing this on a Termux Android device you can use
+
+openThisLocInBrowser1 or openThisLocInBrowser on your device (the programs are found attached to this document) and copy the link and paste that into your browser. (bash openThisLoc
+
+The terminal should paste out a link that you can open in your browser to select the files.
+
+('bash openThisLocInBrowser' should work if you type it in your Linux terminal. Again, if you are having any issues with this, please inform the author.
+
+You can also try chmod +x openThisLocInBrowser
+
+
+ If you wish to view the document directly in a terminal environment (specifically a Linux terminal), it is recommended that you use the following command as opposed to nano (nano can be used but some users might find the line cursor to be annoying and confusing).
+
+less -S 11scriptOfLang.txt
+
+ 
+
+[use '/' to search in the document for a specific section. e.g. '/fig 1' or '/fig 2'
+
+(use left, up, down and right arrows to move around)
+(for the above command use 'q' to exit the program)
+
+
+
+
+
+The above command works but does not have a zoom-out function to see the full ASCII art. This makes it difficult to read some of the ASCII art representing characters and information about the new language. If you manage to find (or even program a program) that can easily
+1) read ASCII art
+2) quickly jump to different parts of the document
+3) read the text of the document
+
+please do contact and inform the author. Thank you
+
+
+
+
+The following document is meant to display the script of itti. It is important that the reader understands the two basic fundamental concepts:
+
+1) itti can be written out in the normal Roman alphabet. There is no need to use the following script.
+
+However, the problem with the Roman alphabet is that it takes longer to both read and write the language and uses much more space. Therefore it is not ideal for representing the language.
+
+2) the computer language does not need new unicode numbers to represent the script. Instead it can use normal alphabet characters, with another program to convert these characters into the itti script. Therefore there will need to be conversion software to both convert what the user types into computer code and to convert the computer code into a readable format for the language.
+
+
+
+Firstly the language is not written in a straight line but instead is written in diagonals going up and down. The program is first written from left to right and then it is written from right to left once it has reached the right of the page. When it reaches the left end of the page it switches back to left to right. Please see figure one below to better understand this point.
+
+
+
+fig 1: start — arrows showing direction writing is in
+
+
+           ############
+          ##        #######
+          ##########    #####
+                          #  ###
+                         ##     #
+                         #       #                                                                                   ####
+                        ##       #                        #                                                  ########  ##
+                       ##        #                         #                                             ####         ##
+                      #         #                          #                                           ####          ##
+                      #         #                           #                                              ###########
+                     #         #                             #                                                      ###
+                    #          #                              #                                                    #   ##
+                    #         #                                #                                                   #    #
+                   #          #                                #             ##                                   #      #
+                  #           #                                 #             ##                                 #       #
+                 #           #                                  #              #                                #        #
+                 #           #                                   #             #                                #        #
+                #            #                                    #            #                               #         #
+               #            #                                      #            #                              #         #
+              #            #                                       #            #                              #         #
+             #             #                                        #           #                             #          #
+            #              #                                         #          #                             #          #
+           #                                                          #         #                            #           #
+          #                                                           #         #                           #            #
+         #                                                             #        #                           #            #
+                                                                       #        #                          #             #
+                                                        ##              #      #                           #             #
+                                                        ####            #     ##                           #             #
+                                                          #######        #  ##                                           #
+                                                            ##   ####    ###
+                                                              #############
+
+
+                                                                                                           ##
+                                ##                                                                         #
+                               ##                               ###                                        #
+                               #                            ####   ###                                     #
+          #                  ###                            ###       ###                                 #
+          #                  #                             #####                              #          #
+          #                 ##                             ##  ##                             #          #
+          ##               #                              ##    #                             #          #
+           #              ##                              ##     #                            #         #
+           #              #                               ##      #                           ##        #
+           #             #                                ##       #                          ##       #
+           #             #                                ##        #                         ##      #
+           ##           #                                 #          #                        ##     #
+            #          #                                  #           #                        #     #        #
+            #         #                                   #            #                       ##   ##      ##
+            #        #                                                  #                      #####    ####
+            ##       #                                                   #                     #########
+            ###     #                                                     #
+            # ##    #                                                      #
+            #   #  #                                                        #
+            #    ####                                                        #
+            #     #  #####
+                 #        ###
+                 #
+                #
+                #
+
+
+fig 1: end
+
+
+
+
+
+
+the reason for this strange writing system is that the writing system shows whether or not a syllable is stressed. Stressed syllables appear at the bottom and unstressed appear at the top.
+
+To show the difference between left to right vs right to left the following rule is applied:
+
+left to right (there is a space between each syllable)
+right to left (there is no space between each of the syllables; everything is joined as a single line)
+
+This can allow for easier reading, so as not to confuse the left to right with the right to left lines (when writing in a computer language they also appear as different colours so as not to confuse them. When writing it is best practice to write with two different colour pens to make reading easier).
+
+please see figure 2
+
+fig 2: start — roughly how writing actually looks
+
+
+                                                                                                           ###     #####
+                                         #####                                                          ####  #         #
+                         ##           ###     ###                                                       #      #         #
+                      ###  ####     ##           #                                                      #                 #
+                    ##        ##                 #                                                      #                 #
+                    #                            #                                                      #                 #
+                    #                            #                                                      #                 #
+                   #                             #                                                      #                 #
+                   #                             #                                                      #                 #
+                   #                             #                                                      #                 #
+                   #                             #                                                      #                 #
+                    #                            #                                                      #                #           ####
+                    ##                           #                                                     ##                               #
+                                                 #                                                                                      #
+                                                ##                                                                                      #
+                                                #                                              ####              ########               #
+        ###########                                              ###########                ###             #####        #######        #
+       #           ##                                     #######         #                 #               #                  #       #
+       #                                                                 #                  #               #                  ##      #
+       #                                                                 #                 #               #                    #     ##
+      #                                                                 #                  #               #                    #     #
+      #                       ###########       #                       #                  #               #                    #     #
+      #                    ###           ########                      #                   #              #                     #     #
+     #              #######                     #                      #                   #              ##                   #
+     #              #                           #                      #                   #               #                   #
+     #              #                           #                      #                   #               ##                  #
+    #               #                           #                      #                   #            ####                   #
+    #               #                           #                      #                   #          ##                      ##
+    #               #                           #                                          #         #                        #
+   #                ##                          #                                          ##        #                       #
+   #                 #                           #      ####                                #        #                       ####
+                     #                           #######    ####                                    #                            ##
+                     #                                          #####                               #                              #
+                     #                                               ###                           #                               #
+                     #                                                  #                          #                               ##
+                     #                                                  #                          #                               #
+                    ##                                                  #                          #                               #
+        #############                                                   #                         #                                #
+                                                                       #                          #                                #
+                                                                       #          #######         #                                #
+                                                                      #         ##       ##        #                                #
+                                                                      #    #####           ########
+                                                                      #####
+
+
+fig 2: end
+
+
+
+As can be seen, the default representation of a syllable looks like a 90-degree angle of 2 straight lines (basically a square cut in half). Please see fig 3
+
+fig 3: start — basic representation of a syllable without any sounds attached to it
+
+
+                                                             #
+                                 #############################
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                  #
+                                  #
+                                   #
+                                   #
+                                   #
+                                   #
+                                   #
+                                   #
+                                   #
+                                   #
+                                   #
+                                   #
+                                  #
+                                  #
+                                  #
+                                  #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+
+
+fig 3: end
+
+
+
+The above figure does not have sounds on it. In order to add sounds onto it, you add symbols onto the lines.
+
+
+Stagement and bridging sounds are written using the same symbols; the only difference is where on the lines the symbol is drawn. For stagement sounds the symbol is added to the middle of each straight line, and for bridging sounds it is added at the point where the two straight lines meet.
+
+Please see figure 4, where the left shows the area stagement sounds would be and the right shows the areas bridging sounds would be
+
+fig 4: start — left representing stagement sounds and right representing bridging sounds
+
+
+                                         #
+                                         #
+                                         #
+                                         #
+                                        #
+                                        #
+                                        #
+                                        #
+                                       ######
+                                       #     ##
+                        #              #       #
+                        #              #        ##
+                        #              #          #
+                        #  ##############         #
+                        #              # #################
+                        #              #           #
+                        #               #          #
+                        #               #          #
+                        #               #          #
+                        #               #          #
+                        #               #          #
+                        #                #        #
+                  ##    #                #        #
+                 #      #   ###          #      ##
+                #       # ##   ##         ##   #
+                #       ##       #         ####
+               #      ###         #
+               #     #  #         #
+               #   ##   #         #
+               #  #     #        #
+               #        #        #
+               #        #        #
+               #        #        #
+                #        #      #
+                #        #     #
+                 ##      #    #
+                   ###   #  ##
+                      ######
+                         #
+                         #
+                        ##
+                         #
+                         #
+
+
+fig 4: end
+
+
+now there are 5 bridging sounds and only one for suffix sound, but the 'y' sound needed for suffix sounds is treated as a stagement sound
+
+please note figure 5 below shows the sounds. The one on the top is the first symbol (the top is the first one of m/u and the bottom is the last one of y/i)
+
+first
+f/u
+
+second
+n/e
+
+third
+y/i
+
+
+fourth
+k/a
+
+fifth
+p/o
+
+
+fig 5: start
+
+
+            #
+            #
+            #
+            #
+             #
+             #   ##
+             #   ##
+             #  # #
+             #  # #
+             # #  #
+              #  #
+              #  #
+             # # #
+             # ##
+             #
+            #
+            #
+            #
+            #
+            #
+            #
+            #
+            #
+            #
+
+
+           #
+           #
+           #
+            ###########
+            #
+            #
+           #
+
+
+             #
+             #
+             #
+      ##################                                                            #
+             #
+             #
+            #
+
+
+           #
+           #
+           ##
+            #
+            ##
+             #####
+                  #
+                  ##
+                   ##
+                    ##
+                     #
+                      #
+                       #
+             ###########
+             #
+             #
+             #
+             #
+             #
+             #
+
+
+              #
+              #
+              #
+              ##
+              #  ##
+              #    #
+              #     #
+              #   ###
+              ####
+              #
+              #
+              #
+              #
+
+
+fig 5: end
+
+
+Now for the defining sounds you only represent the g/t. The bridging sound uses the same symbols as the above (needed for pronoun sounds, such as I, you etc.) and is added to the normal place a bridging sound is added. The direction of the bridging sound also faces the same direction on the inside.
+
+However there remains one exception to the above. If i (this is the default defining sound and its use in writing is purely optional, as when no defining sound there is assumed to be i). Both writing it and excluding it are correct ways to represent it.
+
+Please see figure 6 to see the B/D defining sound and figure 7 to see the two defining sounds g and t (where g is shown on top and t is shown on the bottom)
+
+fig 6
+
+
+                                                       #
+                                                       #
+                                                       ##
+                                                       # ####
+                                                       #     ###########################
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+
+
+                                                    ######
+                                                       ###
+                                                      #  #
+                                                     #    ##
+                                                     #     #
+                                                    #       #
+                                                    #       #
+                                                    #      #
+                                                     #     #
+                                                      #####
+
+
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                       #
+                                                        #
+                                                        #
+                                                        #
+                                                        #
+                                                        #
+                                                        #
+                                                        #
+                                                        #
+                                                       ##
+                                                       #
+
+
+fig 6: end
+
+
+
+fig 7: start — the g defining sound is a line broken into two, and the t defining sound is a curved line, kind of looking like a j
+
+
+                  ##       #################
+                   ########                 #
+                   #
+                   #
+                   #
+                   #
+                   #
+                   #
+                   #
+                   #
+                   #
+
+
+                     #
+                     #
+                     #
+                     #
+                    #
+                    #
+                    #
+                    #
+                    #
+                    #
+
+
+                        ###         ###########
+                        #  ##########         #
+                        #
+                        #
+                        #
+                        #
+                        #
+                        ##
+                         #
+                        ##
+                        ##
+                        ##
+                        #
+                       #
+             #         #
+              #        #
+              #       #
+               ##     #
+                 #   #
+              ## # ##
+               ####
+
+
+fig 7: end
+
+
+To show an s you only need to add a line at the end of the line. If it is at the start of the syllable then you add it to the start/bottom line, and if it is at the end of the syllable you add it to the end/top right of the line
+
+fig 8: start — syllables, one showing s at the end and one showing s at the start
+
+
+                                                                               #
+                                                                               #
+                                                                               #
+                                                                               #
+                                                                               #
+                                                                               #
+                                                           #################   #
+                                                           #                   #
+                                                           #                   #
+                                                           #                   #
+                      #######                              #                   #
+                  ####                                     #                   #
+                 #                                        #                    #
+                 #                                        #                    #
+                 #                                        #                    #
+                 #                                        #                    #
+                  #                                       #                    #
+                  #                                       #                    #
+                  #                                       #                    #
+                  #                                       #
+                   #                                      #
+                   #                                      #
+                   #                                      #
+                   #                                      #
+                   #                                      #
+                   #                                      #
+                   #
+                    #
+                    #
+                    #
+                    #
+                    #
+
+
+                           ###########
+                ###########
+             ###
+          ####
+         ##
+
+
+fig 8: end
+
+Lastly, to show the three hidden sounds (R, L, w) you add a symbol directly after or directly before the hidden sounds, but before the stagement sound.
+
+Whether the hidden sound is drawn before or after the bridging sound is determined by whether it is said after or before the hidden sound when spoken.
+
+The details are shown in figure 9 below.
+
+First is shown L, then below it R, and lastly RR is shown.
+
+fig 9: start
+
+
+                #########
+              ##
+             ##
+             #
+         ######
+      ###    #
+        #    #
+      ##     #
+      #      #
+      #      #
+      ##   #########
+       ####  ##     ##
+              #      #
+              #      #
+              #      #
+              #      #
+              #      #
+              #     #
+              #    ##
+              #  ##
+              ####
+
+
+                     ############
+                  ###
+                ###
+               #
+               #
+               #
+             ###
+            #  #
+         ###   #
+        #       #
+       ##       #
+       #        #
+      #          #
+       #         #
+        ##################
+                 #        ##
+                ####       ##
+             ### #          #
+          ###    #          #
+         #       ##         #
+        #        #          #
+        #         #        #
+       #          #       ##
+       ##         #      #
+        ##        #     #
+         ###      #   ##
+           ###########
+                  #
+                                        #####
+                                ########
+                          ######
+                       ###
+                #######
+                #
+                #
+                #  ###
+                 # #  ##
+                ###     ##
+         #########        #
+        #      ###         #
+       #       # ##        #
+       #      #  ##         #
+      #          ##         ##
+       #         ##          #
+       #          #    ######
+       #          #####  #####
+        #        ########     #
+        #      ## ##           #
+         ######  # #            #
+               ##  ##           #
+               #  ####           ##
+               ### ##             #
+            ###     # #           #
+          ###       # #           #
+        ##          ###           #
+        #           ###          #
+        ##          ## #       ##
+          ##          ##     ##
+            #         ##   ##
+             ##        # ##
+               ##########
+                       #
+                       #
+
+
+fig 9: end
+
+
+
+
+
+Despite the fact that the word forms are made using a hidden sound in the defining sound, they are not shown in writing using the normal method to show the hidden sounds. There are 5 word forms starting from gif and ending in grilf. The 5 forms are shown in figure 10, starting with the first word form being displayed on the top left, the second word form being displayed on the top right, the third word form being displayed on the middle left, the fourth word form being displayed on the middle right, and lastly, the fifth word form being displayed at the bottom.
+
+fig 10: start — the 5 word forms
+
+
+                                                                                                   ##
+                                                                                                   #
+                                                                                                   #
+                                                                                                  #
+                                                                                                  #
+                                                                                                  #
+                                  ##                                                             #
+                                   #                                                             #
+                                   #                                                             #
+                                   #                                                             #
+                                   #                                                             #
+                                   #                                   #####          #          #
+                                   #                                   #    ###########         #
+                                   #                                   #            #           #
+                                   #                                   #           #            #
+                                  #                                    #          #            #
+                                  #                                    #         #            #
+                                  #                                    #       ## #          #
+                                  #                                    #      #   #         #
+                                 #                                     #    ##    #         #
+                  #              #                                     #   ##  ## ##       #
+                  #             #                                      #  ##    ####      #
+                  #            #                                       # #         #     #
+                   #           #                                       ##           #   #
+                   ##         #                                                     ####
+                     ###     ##
+                        #####
+
+
+                                                #
+                                                #
+                                                #
+                                                #
+                                               ##
+                                               #
+                                               #
+                         #                    #
+                        #                     #
+                       #                     #                          ###
+                     ###                     #                         ##  #
+                    #   #                    #                         #    #
+                  ##    #                   #                          #     #
+                 #       #                  #                        ##      ##
+               ##        #                  #                       ##         #                          #
+              #          ##                #                        #           ##                        #
+              #           ##               #                      ##             #                       ##
+              ##          # #             #                      #               #                       #
+                #####     #  #            #                     #               #                        #
+                    ######## #           #                     #                #                       #
+                         ## #######     #                      #               #                      ##
+                               #        #                     #               #                      #
+                                ##    ##                      ##             #                       #
+                                  ####                         ##            ##                    ###
+                                                                 #          # ##                 ##
+                                                                  ##       ##   ##          #####
+                                                                    #     #       ##########
+                                                                     ### #
+                                                                        ##
+
+
+                                                  #####
+                                                       #
+                                                        ##                                               ##
+                                                 #######  #                                              #
+                                                #         #                                             #
+                                               #           #                                           #
+                                              #            #                                          #
+                                              #            #                                         #
+                                              #            #                                         #
+                                              #            #                                        #
+                                              #            #                                       #
+                                               #          #                                        #
+                                               #      ## ##                                       #
+                                                ##      #                                        #
+                                                  ###### #                                       #
+                                                          #                                     #
+                                                           #                                   ##
+                                                            ##                               ##
+                                                              ######                    #####
+                                                                    ####         #######
+                                                                        #########
+
+
+fig 10: end
+
+As with word forms, word tenses are shown using new symbols. Fig 11 shows the tenses future, present and past. Fig 12 shows the default of busy happening, has just happened and was just about to happen. The forms with s are shown on the left and the forms with s are shown on the right. The top is the past tense, the middle is the present tense and the bottom is the future tense.
+
+For figure 12, the top is the default of currently happening, the middle is just happened and the bottom is just about to happen.
+
+
+The top shows the default form of it is currently happening, while the middle shows something has just happened and lastly the bottom shows something that was just about to happen.
+
+
+For fig 11, both forms with s at the start and without s at the start are shown, so that one can see the difference. The left side is without s and the right side is with s.
+
+The top shows the future tense, the middle shows the present tense and the bottom shows the past tense.
+
+fig 13 shows the habitual tense with no s in front on the left and with an s in front on the right.
+
+fig 11: start — future, present and past tense, plus shown with s at start of word
+
+
+                                                                                  ##
+                                                                              ####  #
+                 #####                                                       ##     #
+                 #   ##                                                      #     #
+                 #    #                                                       ##   #
+                 #    #                                                        ## #
+                 #   ##                                                         ###
+                  ###    ####                                                  #####
+                  #######                                                  ####    #####
+                 ###                                                 ######             ##
+              ###  ###                                             ##                     ###
+             ##      #                                             #                         #
+             #                                                     #                          ##
+              #                                                    #
+              #                                                    #
+              #                                                    #
+               #                                                   #
+               #                                                   #
+               #                                                   #
+               #                                                   #
+                #                                                  #
+                #                                                   #
+                #                                                   #
+                #                                                #################
+                #
+                #
+                #
+                #
+                                       #                                                            #
+                                      ###                                                           #
+                                      # ##                                                         ##
+                                    ##   #                                                         # #
+                                   ##     #                                                       ## #
+                                  #        #                                                      #   #
+                                  #        #                                                     #    #
+                                 #         #                                           ##########     #
+                                #          #                           ################       ####### #
+                               #            #                         ##                      #     # #
+                ############# #             #                         #                               #
+                #            ###            #                        #                                #
+                #             ##            #                        #                                #    #
+                #                           ##        #              #                                # ###
+                #                            #    ####               #                                ##
+               ##                            #####                  #                                 #
+               ##                                                   #                                 #
+               ##                                                   #
+               #                                                    #
+               #                                                    #
+               #                                                    #          ##
+               #                                                ###############
+                #                                             ##
+                #
+                #                                                                     ##
+                         #                                                            #
+                        ##                                                            #
+                        #                                                             #
+                        #                                                             #
+                        #                                                            #
+                        #                                                ####        #
+                        #                                               #    ##      #
+                        #                                               #      ###    #
+                        #                                               #         #####
+                       #                                                #             ####
+                       #                                               #                  ####
+                      #                                                #                      ###
+                     ##                                                #                         ##
+                    ##    ###                                          #                           #
+              ############   ##                                        #                            ##
+              #                ##                                      #
+               #                                                      #
+               #                                                      #
+               #                                                      #
+               #                                                     #
+               #                                              #      #   #####
+               #                                               ##########     #####
+               #                                                     #
+               #
+               #
+                #
+                #
+                #
+                #
+                #
+               #
+               #
+
+
+fig 11: end
+
+fig 12: start — busy happening, just happened and was just about to happen
+
+
+                                    ##
+                                     #
+                                     #
+                                    #
+                                    #
+                                   #
+                                   #
+                                   #
+                                  #
+                                  #
+                                 #
+                                 #
+                                 #
+                                #
+                                #
+                                #
+                                #
+                                #
+                               #
+                               #
+                              #
+                              #
+                             #
+                             #
+                 #           #
+                 #          #
+                 #          #
+                 #         #
+                  #        #
+                  #        #                #
+                   #      #                 #
+                    #     #                 #
+                    #    #                 #
+                     ####                  #
+                      ##                   #
+                                           #
+                                          #
+                                          #
+                                         #
+                                         #
+                                        #
+                                        #
+                                       #
+                                       #
+                                       #
+                                      #
+                                      #
+                                      #
+                                     #
+                                     #
+                                    #
+                                    #
+                                   #
+                                   #
+                                  #
+                           #      #
+             ##           ##     #            #
+              #           #     #             #
+               #  #      #     #              #
+               #  #     ##    #               #
+               #  #     #     #              #
+                #  #   #     #               #
+                #   ####    #               #
+                 #          #               #
+                  #        #               #
+                   #      #                #
+                   #     #                #
+                    #####                 #
+                                         #
+                                         #
+                                        #
+                                        #
+                                       #
+                                       #
+                                      #
+                              #       #
+                              #      #
+                             ##     #
+                             #     #
+                            #     #
+                           ##    #
+            #             ##     #
+            ##     #######      #
+             #     #           #
+          #   #    #          #
+          ##   ##  #        ##
+           #     ###      ##
+           #       #######
+            #     #
+            #     #
+             #   ##
+              ####
+
+
+fig 12: end
+
+
+fig 13: start
+
+
+                                                                                              ###
+                                                                                              #  ##
+                                                                                             #     #
+                                                                                             #      ##
+                                                                                             #       ##
+                                                                                             #        ##
+                                                                                             #        # #
+                            ####                                                             #        #  #
+                           ##   #                                                             #        #
+                          #      #                                                            #        #
+                          #      #                                                            #  #############
+                         #       #                                                          #####             ##
+                         #       #                                                    ######                    ##
+                  #########      #                                                 ###                           ##  #
+                  #     #  ###############                                          #                              ###
+                  #
+                  #
+                  #
+                  #                                                                  #
+                  #                                                                  #
+                  #                                                                  #
+                  #                                                                   #
+                  #                                                                   #
+                  #                                                                   #
+                  #                                                                   #
+                  #                                                                   #
+                  #                                                                   #
+                  #                                                                   #
+                  #                                                                   #
+                  #                                                                   #
+                  ##                                                                  #
+                   #                                                                  #
+                   #                                                                 #
+                    #                                                                #
+                    #                                                                #
+                    #                                                                #
+                    #                                                                #
+                     #                                                              #
+                     #                                                              #
+                     #                                                              #
+                      #                                                             #
+                      #                                                             #
+                      #                                                             #
+                      #                                                             #
+                      #                                                             #
+                       #                                             ##########                 #####
+                       #                                           ###         ######    #######
+                      ##                                                             ####
+
+
+fig 13: end
+
+if you want to combine the just finished with just about to finish you would like fig 14
+
+
+fig 14: start
+
+
+                        ##                ##########################
+                       # ####        #####                          ###
+                      #      ########                                  ##
+                     #                                                   ###
+                     #                                                      ####  #
+                     #                                                          ###
+                     #
+                     #
+                     #
+                     #
+                     #
+                     #
+                     #
+                     #
+                      #
+                      #
+                      #
+                       #
+                       #
+                       #
+                        #
+                        #
+                        #
+                         #
+                         #
+                         #
+                         #
+                         #
+                         #
+                         #
+                         #
+                         #
+                         #
+                         #     #
+                         #     #
+                         #      #
+                         #      #
+                         #      #
+                        #       #
+                        #       #
+                        #       #
+        #       ##      #       #
+        ##      # ############# #
+         #      #       #      ##
+         #       #      #
+         #       #      #
+         #       #      #
+         #       #      #
+         #      ##      #
+        #               #
+        #               #
+        #               #
+                         #
+
+
+fig 14: end
+
+The written syllable is meant to show a pattern for 4 syllables, but some words have 2, 6, 10 etc. syllables that do not fall nicely into this stress pattern rule. If a word has only two syllables you need to write the default syllable sound to show the last two syllables are not drawn. You can always join the last two syllables together to make writing quicker
+
+fig 15: start — the figure on the left is an example of a 2 syllable word, and the figure on the right is an example of the silent two syllables you add to the end of the word to ensure that it makes 2 syllables
+
+
+                                                               #
+                                                                #
+                                                                #
+                                                                #
+                                    ##                           #
+                                     ###                         #
+                                        ##                       #
+                                          ##            #################
+                                            ##     #####         #
+                                              ##  ##             #
+                                                ##               #
+                                                 ###             #
+                                                 #  ##           #
+                                                 #               #                          #####################
+                                                 #               #                                              #
+                                                 #               #                                              #
+                                                 #               #                                              #
+                                                  #              #                                              #
+                                                  #              #                                              #
+                                                  #              #                                               #
+                                                  #    #         #                                               #
+                                                   #   #         #                                               #
+                                                    #  #        #                                                #
+                                                    #  #                                                         #
+                                                     # #                                                         #
+                                                       #                                                         #
+                                                       #                                                          #
+                                                       ######                                                     #
+                                                       #     ##                                                   #
+                                                       #                                                          #
+                                                       #                                                          #
+                                                        #                                                         #
+                                                        #                                                         #
+                                                        #                                                         #
+                                                                                                                  #
+                                                                                                                  #
+                                                                                                                 #
+                     #                                                                                           #
+                     #                                                                                          ##
+                      #                                                                                         #
+                      ##                                                                                       #
+                      ###                                                                                      #
+                      # ########                                                                              ##
+                     #          #########################################                                     #
+                     #  ####               ######                                                            ##
+                    # ##    #              #     ##                                                          #
+                   #####     #             #       #                                                         #           ###############
+                  ###  #      #            #       #                                                         ############              #
+                ####   #       #           #        #                                                                                  #
+               ### #   #       #           #        #                                                                                  #
+               #####   ##      #           #        #                                                                                  #
+                       # #     #           #        #                                                                                  #
+                       #  #    #           #        #                                                                                  #
+                       #   #####           #        #                                                                                  #
+                      #                    #       #                                                                                   #
+                      #                    #       #                                                                                   #
+                      #                    #       #                                                                                   #
+                      #                    ##    ##                                                                                    #
+                      #                     #####                                                                                      #
+                      #                                                                                                               #
+                      #                                                                                                               #
+                      #                                                                                                               #
+                       #                                                                                                              #
+                       #                                                                                                              #
+                   #######   #####                                                                                                    #
+                 #############                                                                                                        #
+                         #                                                                                                           #
+                         #                                                                                                           #
+                         #                                                                                                           #
+                         #                                                                                                          #
+                         #                                                                                                          #
+                         #                                                                                                          #
+                         #                                                                                                          #
+                         #                                                                                                          #
+                         #                                                                                                          #
+                         #                                                                                                          #
+                         #                                                                                                          #
+                        #                                                                                                           #
+                        #                                                                                                           #
+                        #                                                                                                           #
+                        #                                                                                                           #
+                                                                                                                                   ##
+
+
+fig 15: end
+
+
+The last thing to cover is how numbers work. The language has a base 900 number system that is made up of 30 numbers. 0 to 9 is made exactly the same way as normal numbers,
+
+
+To get numbers 10 to 19 you use the initial number and show that it is divided by 10 by writing the number with 2 lines vs a single line as you would normally have.
+
+
+
+fig 16: start — numbers 0, 10, 1, 11, 2 and 12 shown
+
+
+                                                                            #
+                                                                            #
+                                                       #                   #
+                                                       #                  # ########
+                                                       #                 ###        #
+                          #                            #                ##           #
+                        ##                             #               ##            #
+                 #######                               #                              #
+                    ## ##                              #                              #
+                   #     ##                            #                               #
+                  #        #                           #                               #
+                 #          #                          #                               #
+                 #           ##                        #                               #
+                #              #                       #                               #
+                #               #                      #                              #
+                #                #                     #                              #
+                #                 #                    #                             #
+                #                 #                   #                             #
+                 #                 #                  #                            #
+                 #                 #                  #                           #
+                  #                 #                 #                          #
+                   #                #                                           #
+                    ##              #                                          #
+                      #             #                                        ##
+                       ###         #                                       ##
+                          #########                                       #
+                                                                        ##
+                                                                       #
+                                                                       #
+                                                                      #
+                                                                      #                    ###
+                                                                     #               ######
+                                                                    #             ###
+                                                                   #           ###
+                                                                  ##    #######
+                                                                  ######
+                                                    #
+                                                    #
+                                                    #
+                                                    #
+                    ######                          #                              ##
+                 ###      ##                        #                          ####  ###
+                #           #                        #                       ##        #
+                #           #                        #                     ##           #
+              ##             #                       #                   ##             #
+              #               #                      #                  #                #
+             #                 #                                       #                 #
+             #                  #                                     ##                  #
+             #                                                        #                   #
+                                                                                           #
+                                                                                           #
+                                                                                           #
+                                                                                          #
+                                                                                          #
+                                                                                         #
+                                                                                        #
+            #                                                                          #
+            #                                                                         #
+            #                                                                       ##
+             #                                       #                             #
+             #                                       #                            ##
+              #                 #                    #
+              #                #                     #
+               #               #                      #
+               #               #                      #
+                #             #                       #
+                 #           #                        #
+                  ##        #                          #
+                    ##      #                          #                 ###
+                      ######                           #                #
+                                                       #               ##
+                                                       #              #
+                                                       #             ##
+                                                       #             #
+                                                       #            #
+                                                       #           #
+                                                                  ##
+                                                                  ##                           ##
+                                                                    ###########            ####
+                                                                               ############
+
+
+fig 16: end
+
+To represent 20 to 29, you do the same concept but simply split the line into 3 as opposed to two
+
+fig 17: start — 0, 20, 1, 21, 2 and 22, 3, and 23 are shown
+
+
+                  ##
+                 #                             #
+                #                              #                                                            ####
+                ########                       #                                                                ####
+               #       ##                      #                               ######                               #######
+               #         #                     #                           ####     #                                      ###
+              #           ##                   #                         ##         #                                        ##
+              #            #                    #                    ####           #                                         #
+              #            #                    #                   #               #                                         #
+              #            #                    #                                   #                                        #
+             #             #                    #                                  #                                        #
+             #             #                    #                                  #                                       #
+             #             #                    #                                 #                                       #
+             #             #                    #                                 #                                      #
+              #           #                     #                                #                                     ##
+              #           #                     #                                #                                  ###
+              #           #                     #                               #                                 ##
+               #          #                     #                              #                               ###
+               #         #                      #                              #                             ##
+                #       #                       #                             #                          ####
+                #      #                        #                            #                         ##
+                 ######                         #                           #                        ########
+                                                                           #                                 #####
+                                                                          #                                       ###
+                                                                         #                                           ###
+                                                                        #                                               ##
+                                                                      ##                                                  #
+                                                                      #####                                               ##
+                                                                           ######                                          #
+                                                                                 #########                                ##
+                                                                                                                         #
+                                                                                                                        #
+                                                                                                                       #
+                                                                                                                     ##
+                                                                                                                   ##
+                                               ##                                                                ##
+                                                #                     #                                     #####
+                ####                            #                    ####
+               ##   ##                          #                   ### ####
+             ###      ###                       #                          ##
+                         #                      #                            ##
+                                                                              ##
+                                                                               ##
+                                                                                ##
+                                                                                 #
+                                                                                                                    #
+                                                                                                                  #########
+           #               ##                                                                                   #####      #
+           #                #                                                                                   ##          #
+           #                #                                                                                                #
+          #                 #                    #                                                                           #
+          ##                #                    #                                                                            #
+           #               #                      #                        #                                                  #
+           #               #                      #                       ##                                                  #
+            #              #                      #                      #
+            #             #                                             #
+            #             #                                            #
+            #            #                                            #
+            #           ##                                           ##
+                                                                    ##
+                                                                    #
+
+
+                                                                                                                           ##
+                                                  #                                                                       ##
+                                                  #                                                                     ##
+                                                  #                                        ###                        ##
+                                                  #                                     ###                       ####
+                                                  #                                 ####                           ####
+                                                  #                            #####                                   ##
+                                                   #                        ###                                         ###
+                                                   #                                                                      ##
+                                                   #                                                                       #
+                                                                                                                            #
+                                                                                                                            #
+                                                                                                                            #
+                                                                                                                            #
+                                                                                                                            #
+                                                                                                                           ##
+
+
+                                                                                                     ##
+                                                                                                       ##       #####
+                                                                                                         #######
+
+
+fig 17: end
+
+Now to distinguish 31 and 901, you simply write the number on top of a combination of two numbers.
+
+
+
+fig 18: start — this shows 65 (30*2+5)
+
+
+                                       #####
+                                      #     ##
+                                    ##       #
+                                  ##         #
+                                 #            #
+                               ##              #
+                             ##                #
+                                               #
+                                               #
+                                               #
+                                               #
+                                               #
+                                               #
+                                               #
+                                               #
+                                               #
+                                              #
+                                              #
+                                              #
+                                             #
+                                            #
+                                            #
+                                           #
+                                          #
+                                         #
+                                         #
+                                        #
+                                       #
+                                       #
+                                      #
+                                     #
+                                    ##
+                                   #
+                                   #
+                                   ##########
+                                             ####
+                                                 ###
+                                                   ##
+
+
+                                          ####
+                                       ###    ###
+                                      #          ###
+                                     ##             ##
+                                     #
+                                    #
+                                    #
+                                    #
+                                    #
+                                    #
+                                    #
+                                    #
+                                    #
+                                    #
+                                    #   ###########
+                                    # ##          ##
+                                     ##             #
+                                                    #
+                                                    #
+                                                     #
+                                                     #
+                                                     #
+                                                     #
+                                                     #
+                                    #                #
+                                    ##               #
+                                      ##             #
+                                       ##           #
+                                         #         #
+                                          #        #
+                                          ##      #
+                                           #     ##
+                                            ######
+
+
+fig 18: end
+
+
+
+To show the plus sound you use a normal plus like in English and minus uses a normal minus sign, to show a variable you use a funny looking x like symbol. Please see figure 19 for reference
+
+
+
+
+fig 19: start
+
+
+                                 #
+                                 #
+              ###                #
+            ##   ######          #
+            #                    #
+            #                    #
+            ##                    #
+             #                    #       ##
+              #                   #    ###
+              #                   #####
+              #           #########
+              #                   #
+              #                   #
+               #                  #
+               #####              #
+                    #####         #
+                        #         #
+                         #        #
+                         #        #
+                         #        #
+                        #         #
+                       #
+                      #
+                  ####
+                ##
+               #
+
+
+                    ###
+                 ###
+                 #
+                #
+                #                               #
+                #                            ###
+                #                         ###
+               #            #        #####
+               #             ########
+                #
+                #
+                #
+                 #
+                 #
+                  ##
+                    ##
+                      #
+                      #
+                       #
+                       #
+                       #
+                       #
+                       #
+                      #
+                 #####
+
+
+                                       ####
+                  #####  #         ####    #
+              ####  #####        ##        ###########
+             ## ####            #         ##
+             ####            ###         # #
+              #                         #  #
+              ##                       #   #
+              ##                      #    #
+              ##                     #     #
+              # #                    #     #
+            #  ##                   #      #
+            ######                  #      #
+               #  ###              #      #
+               #   # #             #      #
+                    ##             #     #
+                     ##       #    #    #
+                      #       #    #   #
+                      #       #    # ##                   #
+                      #        ######                    ##
+                     ##              #                  ##
+                    ##                #                ##
+                  ##                   ##            ##
+     #     #######                       ############
+     ###       ##
+       #     ##
+        #####
+
+
+fig 19: end
+
+
+Because numbers don't follow the two syllable writing system they can't be represented in writing like other sounds
+
+
+instead a circle appears in place of the number and then the number appears after that
+
+
+fig 20: start
+
+
+                                             ##
+                                          #########
+                                        ##         #
+                                      ##            #
+                                      #             #                       ######
+                                     #              #               ########     ##
+                                    #               #               #             #
+                                    #               #                             #
+                                   #                #                             #
+                                   #                #                             #
+                                  #                 #                             #
+                                  #                 #                             #
+                                  #                 #                            #
+                                  #                #                             #
+                                   #               #                             #
+                                   #              #                              #
+                                    #             #                              #
+                                    ##           #                               #
+                                      #          #                               #
+                                       ##       #                                #
+                                         #######                                 #
+                                                                                ##
+                                                                                #
+                                   ###
+                   ################
+                   #                                                                            ###############
+                   #                                                                   #########              #
+                   #                                                                                          #
+                   #                                                                                          #
+                   #                                                                                           #
+                    #                                                                                          #
+                    #                                                                                          #
+                    #                                                                                          #
+                    #                                                                                          #
+                    #                                                                                          #
+                    #                                                                                          #
+                    #                                                                                          #
+                    #                                                                                           #
+                    #                                                                                           #
+                    #                                                                                           #
+                    #                                                                                           #
+                    #                                                                                           #
+                    #                                                                                           #
+                    #                                                                                           #
+                    #                                                                                            #
+                    #                                                                                            #
+                    #                                                                                            #
+                    #                                                                                            #
+                    #                                                                                            #
+                    #                                                                                            #
+                    #                                                                                            #
+                    #                                                                                             #
+                                                                                                                  #
+                                                                                                                   #
+                                                                                                                   #
+                                                                                                                   #
+                                                                                                                   #
+                                                                                                                   #
+
+
+fig 20: end
+
+
+finally let us finish with two examples
+
+hello
+
+
+example of hola said (hello)
+
+1.
+hello
+hola
+defining sound
+pik
+
+pik-o: la--ye
+
+
+fig 21: start — hola
+
+
+                                                                     ##
+                                                                    #####  ####
+                                                                    #   ## #  ##
+                                           ###############     #   #     # #####
+                                            #   #               ##########################
+                                           ##   #                  #      #             ##
+                                           ##   #                  ##     #            ##
+                                           ######                   ##   ##            #
+                                            #                        #####            ##
+                                             #                                        #
+                                             #                                       #
+                                             #                                      ##
+                                             #                                     ##
+                                             #                                      #### #
+                                             #                                         ####
+                                             #                                            #
+                                             #                                            #
+           ##                                                                             #
+             #                                                                            #
+             ###       ######                                                             #
+               ##   ###     #     #                                                       #
+                #####       #    #######                                                  #
+                 ###        #    #     ##                                                 #         #
+                  ###        #   #                                                        #         #
+                   ###       #   #                                                                  #
+                   # ###     #  #                                                             #############
+                   #   ##    #  #                                                                   #     #######
+                   #    ##   ####                                                                   #          #
+                   #     ##   ##                                                                    #         ##
+                   #     ##   ##                                                                    #        ###
+                   #                                                                                #        # #
+                   #                                                                                        #  #
+                   #                                                                                       #   #
+       ##          #                                                                                      ##   #
+       #           #                                                                                     #     #
+        #          #                                                                                    #      #
+        #          #                                                                                   #       #
+        #         #                                                                                   #         #
+        ##       ##                                                                                             #
+         ##     ##                                                                                              #
+          ##  ###                                                                                               #
+            ###                                                                                                 #
+                                                                                                                #
+
+
+fig 21: end
+
+2.
+you are a dog
+perro (plus you pronoun)
+defining sound
+pi+o
+
+po-kek: LLo--ya
+
+
+fig 22: start — you are a dog
+
+
+                                     #######
+                                 ####       #####
+                               ####              ###########                                  ##   ###
+                                #  ##                      ##                                ####  # ##
+                                #    ##                     #         ##########             ## ####  # ####
+                                #      #                    #        #          ###        #### ########    ######
+                                #       #                   #        #            ##      ##  ##  #          #   #
+                                #        ##                 #       #                         #   #          #   #
+                               ##          #                ##      #                          #  #         #    #
+                                #           #                #      #                          # ##         #    #
+                                #            #               #     #                           # #          ##   #
+                                #             #              #     #                            ##           ## #
+                                #              ##            #     #                                          ###
+                                #               ##           #     #                                            #
+                                ##               ##           #   #                                             #
+                                 #                 ##         #   #                                             #
+                                 #                   #        #   #                                             #
+                                 ###                          ## #                                              #
+                                   ##                          # #                                              #
+                                     ##                        # #                                               #
+                                      #                        ##                                                #
+                                       ##                      ##                                                ##
+                                         #                                                                        #
+                                          #                                                                       #
+                                          ##
+                                           #
+                                            #
+                                 #############
+                                 #           #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #
+                                 #                                                                                     #
+                                 #                                                                                     #
+                                 #                                                                                     #
+                                 #                                                                                     #
+                                  #                                                                                     #
+                                  #                                                                                     #
+                                  #                                                                                     #
+                                  #                                                                                     # ####
+                                   #                                                                            ##########   ####
+                                   #                                                                           #        #        #####
+                                                                                                                    #            #
+                                                                                                                        #            #
+                                                                                                                        #           #
+                                                                                                                        #          #
+                                                                                                                        #          #
+                                                                                                                        #         #
+                                                                                                                        #        ##
+                                                                                                                        #        #
+                    #                                                                                                   #        #
+                ########                                                                                                #       #
+                    #   #########                                                                                               #
+                    #     #      ###                                                                                            #
+                    #      #                                                                                                  #
+                    #      ##                                                                                                    #########
+                    # ######                                                                                                                 #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                    #                                                                                                                  #
+                   #                                                                                                                   #
+                   #                                                                                                                   #
+                  #                                                                                                                    #
+                  #                                                                                                                     #
+                 #                                                                                                                      #
+        #        #                                                                                                                      #
+        #       #                                                                                                                       #
+        ##     #                                                                                                                        #
+         #    ##                                                                                                                        #
+         #####
+
+
+fig 22: end
+
+
+3.
+above (second form) [tense just happened]
+arriba
+defining sound
+glif
+ gif-a: wi--naf (second form) [tense just happened]
+glif-t: a--wi:: naf-ye
+
+
+fig 23: start
+
+
+                                                                                                                      #
+                                                                                                                     #######       #####
+                                                                                                                      ####  ########           ############
+                                 ###########                                                                          ## ####                             #
+                                 #          ###        #####                                                          ##   ####                           #
+                                 #             ###          ######                                                    ##     ###                         #
+                                 #                              #                                                     ##      ###                        #
+                                  #                             #                                                     ###       ##                       #
+                                  #                            #                                                      ###        ##                      #
+                              #   #                           #                                                       ###         #                      #
+                              #   #                          #                                                         ##          ##                    #
+                              #   #                         ##                                                         ##           ##                  #
+                              #   #                        ##                                                          ##            #                  #########################
+                              #    #                      ##                                                     ##### ##                                                      # #
+                              #    #                      #                                                           #######                                                  #
+                               #   #                    ##                                                              #                                                      #
+                               #   #                   ##                                                               #                             
+                               #   #                   ##########                                                       ##                                                     #
+                               #   #                            #                                                       ##                               
+                               #   #                            #                                                        #                                                      #
+                                                                #                                                        #                            
+                                                                #                                                        #                            
+                                                                #                                                        ##                           
+                                                                                                       ###                                         #                           #
+                    ##                                                  ###  #  #                                                                     
+            ####    # #                                                #   # #  #                                                                     
+             ################                                        ####   ## ##                                                                     
+            ##############  #                                     ### #  ###############                                                              
+           #################                                          #     ##   #     #                                                              
+           #   ## ########                                            #    # #   #    ##                #####    #######                              
+           #       ##### #####                                        ##  ## ##  #    ##                #   #####  #                                  
+           #       # ###      ##                                       # ##   #  #    #     ####        # ##  ## #  #                                 
+          #       #   # ########                                       ###     ##     #     #  ##       #     ##     #                                
+          #      #     #                                                       #     ##     #  # ###    #     ##      #                               
+          #      #     #                                                            # #     ## #    ##  #    ###      #                               
+          #     #      #                                                           ## #      # #     ##  #    #       #                               
+          #     #      #                                                          ##  #      # #      ## #    #       #                               
+         #      #      #                                                         ##  #       ###        ##    #       #                               
+         #      #    ###                                                        ##   #        ##        ##    ##     ##                               
+                 #####                                                         #     #       # #               #    ##                                
+                                                                              ##     #       # #                ####                                  
+                                                                                      #      # #                                                      
+                                                                                      #      # #    ######                                            
+                                                                                      #     # ######                                                  
+                                                                                      #     #  #                                                      
+                                                                                      #     #  #                                                      
+                                                                                     ##     # ##                                                      
+                                                                                     ##       #                                                       
+                                                                                     ##       #                                                       
+                                                                                     #        #                                                       
+            #                                                                        #        #                                                       
+            #                                                                        #        #                                                       
+            #                                                                                 #                                                       
+            #
+            #
+           #
+           #
+           #
+           #
+           #
+           #
+           #
+           #
+           #
+           #
+
+
+fig 23: end
+
+
+
+4.
+chicken [shortened form]
+pollo
+
+
+ti-kok: fon--ya (before shortened)
+sti-kok
+
+fig 24: start
+
+
+                                #
+                            ############
+                       ######   ##      #
+                       #  #      #      #
+                          #      #      #
+                          ##     #      #
+                           #     #      #     ##########
+                           #    ##      #    ##
+                          ######        #    #
+                            #           #   #                               ######
+                            ##          ##  #                        #######     #
+                             ##          # #                                     #
+                              ##         # #                                     #
+                               #         ##                                      #
+                               ##        ##                                      #
+                                #        ##                                      #
+                                 #                                               #
+                                  #                                              #
+                                   #                                             #
+                            #########                                            #
+                            ##                                                   #
+                             #                                                   #
+                             #                                                   #
+                             #                                                   #
+                             #                                                   #
+                             ##                                                  #
+                              #                                                 #
+                              #                                                 #
+                                                                                #
+                                                                                #
+                                                                               #
+                                                                               #
+                                                                              ##
+          ###############                                                     #
+          #                                                                   #
+          ##                                                                 #
+           #                                                                 #          ##########
+           #                                                                 #  ########          #
+           #                                                                 ###                  ##
+           #                                                                                       #
+           #                                                                                        #
+           #                                                                                        #
+           #                                                                                        #
+           #                                                                                        #
+           #                                                                                        #
+           #                                                                                        #
+           #                                                                                        #
+                                                                                                    #
+                                                                                                    #
+                                                                                                   #
+                                                                                                   #
+                                                                                                   #
+                                                                                                   #
+                                                                                                   #
+                                                                                                   #
+                                                                                                  #
+              #                                                                                   #
+              #                                                                                   # #
+              #                                                                                   ##
+              #                                                                                   ##
+              #                                                                                   ##
+              #                                                                                   ##
+              #                                                                                    #
+              #                                                                                   #
+              #                                                                                   #
+              #                                                                                  ##
+              #
+              #
+              #
+              #
+      #####################
+
+
+fig 24: end
+
+5.
+itti
+bi-ki: ki--ya
+
+fig 25: start
+
+
+                       ##
+                         #
+                          #
+                           ##                                                       #
+                             #                                                      #
+                             #########                              ##              #
+                             # ##     ##########          ####   #####         #    #
+                             #  ##                          #####    #    #######   #
+                             #    #                                  #    #     #  #
+                              #    ##                                #   #      # #
+                              #      #                               #   #      ##
+                              #      ##                              #  #       #
+                              #       ##                             # #       ##
+                              #        #                             # #     ## #
+                               ##                                   # #     ##  #
+                                ##                                 ###     #    #
+                                 ##                                ##      #    #
+                                  ##                               ##    ##     #
+                                    #                                   ##      #
+                                     #                                 ##       #
+                                     #                                 #       ##
+                                      #                               ##       #
+                               ###    #                                        #
+                               #  ######                                       #
+                               #                                               #
+                               ##                                              #
+                                #                                              #
+                                #                                              #
+                                #                                              #
+                                #                                              #
+                                ##                                             #
+   ##                            #                                             #
+    ##                                                                         #
+      #                                                                        #             #
+      #                                                                        #              #
+       #               ####                                                    ##             #
+        # ##        ###                                                                       #
+         ###########                                                                          #
+          ##                                                                                  #
+           #                                                                       #####      #
+           ##                                                                          ####################
+           # #                                                                                #           #
+           #  ##                                                                              #          #
+           #   ##                                                                             #         #
+           #    ##                                                                           #         #
+           #     ##                                                                          #        #
+           #      #                                                                          #        #
+            #                                                                                #       #
+            #                                                                                #      #
+            #                                                                                      #
+            #                                                                                      #
+             #                                                                                    #
+                                                                                                 #
+                                                                                                ##
+                                                                                               ##
+            #####                                                                             ##
+           #     #                                                                           ##
+          ###    #                                                                           ##
+          #  #   #                                                                             ###############
+          #     #                                                                                            #
+          #     #                                                                                            #
+          ##   #                                                                                             #
+           #####                                                                                             #
+                                                                                                             #
+                                                                                                             #
+                                                                                                             #
+                                                                                                             #
+                                                                                                             #
+                                                                                                             #
+             #                                                                                                #
+             #                                                                                                #
+             #                                                                                                #
+             #                                                                                                #
+             #                                                                                                #
+             #                                                                                                #
+             #                                                                                                #
+             #                                                                                                #
+                                                                                                               #
+                                                                                                               #
+                                                                                                               #
+                                                                                                               #
+
+
+fig 25: end
+
+
+
+...
+
+
+============================================================
+
+
+12convertingTheScriptToComputerLang.txt
+---------------------------------------
+
+As mentioned in the previous document, there is no need to create a new Unicode arrangement for this new language, as the current Unicode representation of characters is sufficient to represent these characters.
+
+This document will specifically explain how such a language is represented using a normal typing keyboard found on any laptop or computer or a virtual keyboard found on any smartphone.
+
+The following works on any English or Spanish QWERTY keyboards. For other language keyboards, such as German, typing may become less fluid and therefore more difficult.
+
+Firstly, the direction of 'left to right' or 'right to left' does not need to be represented, as that is determined by page size and therefore it is up to the programs converting this computer data into text to be displayed on the screen to decide which direction the text is to be displayed in.
+
+Some keyboards allow for two buttons to be pressed at the same time, and it is these that are the norm and ideal for writing, and the software when writing will automatically write out the characters correctly. If you only have a keyboard that writes one character at a time that is also fine, but it means that typing will become slower.
+
+The rule for representing characters that are two pressed together is that right is before left.
+
+All characters are made from combining only [q, a, w, s, d] with [u, j, i, k, o, l].
+
+Empty spaces do not need to be represented as the software can do that automatically. For example, if you have a two-syllable word and then a defining sound, the program automatically knows you need two empty spaces because the rules of itti say that a defining sound can only appear at the start of a word and the stress pattern needs to be reset back to its normal start.
+
+Defining sounds
+
+Numbers are written with normal base-9 numbers (this is to save space), and plus/minus etc. is shown by adding a + or - at the start, and variables are shown by adding an = at the start of the number.
+
+However, when typing it out the software would be clever enough to convert the above, and how you actually type it is by using double qawsd combined with double ujikol:
+
+double u + double qawsd = 1 to 5
+e.g.
+u + u + q + q = 1 (on keyboards where you can tap two characters at once it is only u + q; the reason for this is that the difference between u and then q pressed and with them being pressed at the same time is easily done by the computer)
+u + u + a + a = 2
+u + u + w + w = 3
+u + u + s + s = 4
+u + u + d + d = 5
+
+double j + double qawsd = 6 to 10
+double i + double qawsd = 11 to 15
+double k + double qawsd = 20 to 25
+double o + double qawsd = 26 to 29 and then 0
+
+double l + q = plus sound
+double l + w = minus sound
+double l + d = character sound for variables
+
+Any e combinations are used for computer functions, e.g. e + u = enter, etc.
+
+
+============================================================
+
+
+============================================================
+
+
+13numberDirections.txt
+----------------------
+
+As mentioned before, numbers are the same as normal numbers with some adjustments.
+
+However, there is one exception to this. The number 8 isn't drawn like a B.
+
+fig 1: start — 8 drawn
+
+
+                                        #
+                                         #
+                                          ##
+                                            ##
+                                        #     ###
+                                        #        ###
+                                        #           ##
+                                        #             #####
+                                        #                  #
+                                        #                   ##
+                                        #                    #
+                                        #                     #
+                                        #                      #
+                                        #                      #
+                                        #                      #
+                                        #                      #
+                                        #                      #
+                                       #                       #
+                                       #                       #
+                                       #                       #
+                                       #                       #
+                                       #                      #
+                                       #                      #
+                                       #                     #
+                                       #                   ##
+                                       #                 ##
+                                     ####################
+                                       ######
+                                       #     ####
+                                       #         ###
+                                      #             ##
+                                      #               ##
+                                      #                 ###
+                                      #                    ##
+                                      #                      #
+                                      #                       #
+                                      #                       #
+                                      #                        #
+                                      #                         #
+                                      #                         #
+                                      #                          #
+                                      #                          #
+                                      #                          #
+                                      #                          #
+                                      #                         #
+                                      #                        #
+                                      #                       #
+                                      #                      #
+                                      #                    ##
+                                      #                   #
+                                      #                 ##
+                                      #              ###
+                                      #           ###
+                                      #       ####
+                                 ###  #     ##
+                                   ## #  ###
+                                     ####
+                                      #
+                                      #
+                                      #
+                                      #
+                                      #
+                                      #
+
+
+fig 1: end
+
+
+When speaking, the difference between 901 and 31 is done by splitting one syllable into two.
+
+In writing this is shown by the direction of the number. If the next number forms part of the same number, the number is drawn in the opposite direction. Please see fig 2 below.
+
+fig 2: start
+
+
+                ###
+               ##  #
+              #    #
+              #     #
+              #      #
+              #       #               #
+             #         #             # ##
+             #          #           #  ##
+            #                      # ## #                   ####     #    #
+            #                     # #   #                       ####   #   #
+            #                    #  #   #                           ### ######
+            #                   ## #    #                              ##   # ##
+            #                   ###     #                              #    #   ##
+            #                  ##       #                              #    #     ##
+            #                  ##       #                             #      #      #
+            #                           #                            #       #       #
+            #                           #             #             #         #      #
+            #                          #        ######            ##          #       #
+            #                          #                         #            #        #
+            #                          #                        #             #         ##
+            #                          #                     ###              #          #
+            #                          #                      ####            #
+            #                         #                           ##          #
+            #                         #                             ##        #
+            #                        #                                ##      #
+            #                        #                                  #     #
+            #                       #                                    #   #
+            #                      ##     #########                      #   #
+            #                      #               ###                   #   #
+            #                     #                   #                 ##   #
+            #                    ##                                   ##     #
+            #                   ##                                  ##
+                                ###                       #      ###
+                                   ####                    ######
+                                       ######
+
+                                                                                      #
+                                                                                      #
+                                                                                      #
+                                                                                      #
+                                                                                      #
+                                                                                      #
+                                                                      #              #
+                                                      #######          #   #         #
+                                                     ##     #####       # #          #
+                               ####               #   #    #   ##        ##          #
+                             ##    #            ###    #####   #         ##          #
+                            #      #        ####                #        # #         #
+            ##            ##        #   ####                    #        #  #        #
+          ## #                      #  #                         #      #    #       #
+         ##  #                      #                            #      #    #       #
+        #    #                      #                             #     #     #      #
+       #     #                      #                             #     #     #      #
+            #                      #                              #     #     #      #
+            #                      #                              #     #     #      #
+            #                     #                               #     #     #       #
+            #                    #                  #              #     ##   #       #
+            #                   #              #####               #       ####        #
+            #                   #            ##                    #
+            #                  #                                   #
+            #                ##                                    #
+            #              ##                                      #
+            #             ##                                       #
+            #             ############
+            #
+            #
+            #
+            #                                                                        ###
+                             ###                                                   ##
+                             # #                               ########          ######
+                            #   #                             #        ##         #    ##
+           #####            #   #                 ###         #                  #       ##
+         ##     ##          #   #        #########           #                    #       #
+        #         ###       #   #                           #                     ##      #
+        #                  ##    #                          #                       ##    #
+       #                   ##    #                         #                          #  ##
+        #                  ##    ##                        #                           # #
+         #                 ##    #                         #                            #
+          #                ##   #                          #       #####               ###
+           ##              #####                #####      #     ##     #              # #
+             ##            ##           ########            #    #       #            #   #
+               ##          ####                             #   #        #            #   #
+                ##         ##  ##                           ####         #          ##    #
+                 ##         #   ##                           ##          #          #     #
+                  ##        #    #                           ###        ##         #     ##
+                   #        #    #                           #  ##     ##          #    #
+                #####       #   #                           #     #####            #####
+           #####            #  #
+   ########               ### ##
+                            ###
+
+
+fig 2: end
+
+
+14wordsMoreThan4Syllables.txt
+-----------------------------
+
+If a word happens to be greater than four syllables, then you do not convert it the previous way but instead do the following.
+
+Remove all hidden sounds from the Spanish word (you do not really need them, as there is enough context in the words to tell them apart).
+
+Secondly, to represent two syllables as one syllable: the first bridging sound (vowel) stays the same and is represented the same; the second bridging sound is represented by a bridging sound at the end of the word.
+
+a = B
+e = D
+i = K
+o = N
+u = F
+
+So 'i-a', for example, would become 'ib'.
+
+Now for the first consonant it is represented by a combination of an s/sh sound plus a stagement sound, and for the second it is represented by a combination of stagement sounds and an s/sh sound at the end of the word.
+
+The method is still the same as previously for the 24 sounds, but just with different sounds.
+
+1. fof: a = B = no hidden sounds 'a'
+2. nof: b = D = 'ar'
+3. pof: c = K = 'al'
+4. kof: d = N = 'wa'
+5. fon: e = f = 'war'
+6. non: f = t = 'wal'
+7. pon: g = m = 'la'
+8. kon: h = sB = 'lar'
+9. fop: i = sd = 'lal'
+10. nop: j = sk = 'ra'
+11. pop: k = sn = 'rar'
+12. kop: l = sf = 'ral'
+13. fok: m = st = 'as'
+14. nok: n = sm = 'ars'
+15. pok: o = shB = 'als'
+16. kok: p = shD = 'was'
+17. fo: q = shK = 'wars'
+18. no: r = shn = 'wals'
+19. po: s = shf = 'las'
+20. ko: t = 'shT' = 'lars'
+21. of: u = 'shM' = 'lals'
+22. on: v = 's' = 'ras'
+23. op: w = 'sh' = 'rars'
+24. ok: x = 'z' = 'rals'
+
+Please note that s forms of the defining sound still count as shortening, and you would remove one or two syllables from the last syllable of these words the same way as before using the 's' to shorten it.
+
+Please also note that if the syllable structure is odd (5, 7, 9, 11, etc.) the last syllable is removed.
+
+An example of a translation:
+'va-te' = slards ({ad=A:E} {sl*r*s=V:T})
+
+
+15mixingWithNativeLang.txt
+-----------------------------
+
+Mixing This New Language with Your Mother Tongue
+
+Despite the fact that Itti is designed to be easier than natural languages, it is unrealistic to expect people to start speaking the language without needing to practice/learn it first.
+
+For this reason, the language allows you to use a basic form of the language where all the grammar is the same as normal Itti, but instead of learning all the Itti words or trying to convert them from Spanish, one can use words from their own language spoken.
+
+This is where you would use the 'b' defining sounds.
+
+Bip is used for names.
+
+Bik is used for words from other languages.
+
+bin is the ender to show it has ended.
+
+Below is an example writing using English words. All of this is correct Itti when substituting English words inside.
+
+bok happy bon
+The above means you are happy.
+
+Another example would be:
+buk happy bun yerfs bu
+
+I am happy because of you
+OR
+You made me happy
+
+How you would draw the 'B' defining sound is like the way you would draw the d defining sound, but instead of a circle, it becomes a figure-eight symbol. Please see the figure below.
+
+fig 1start
+
+
+                                                                                                                                                      
+                                                                                          ##                                                          
+                                                                                        ##  ####                                                      
+                                                                                      ##        ####                                                  
+                                                                                    ##              ####                                              
+                                                                                    #                   ###                                           
+                                                                                   #                       ##                                         
+                                                                                   #                         ##                                       
+                                                                                  #                            ##                                     
+                                                                                  #                              ##                                   
+                                                                                 #                                 ##                                 
+                                                                                 #                                   ##                               
+                      ###                                                       #                                      ##                             
+                       # ##############                                         #                                        ##                           
+                       #               #########                                #                                          ##                         
+                     # #                        ###                             #       #                                    ##                       
+                     # #                           ###                         #        #                                      #                      
+                     ##                               #####                    #        #          #                            #                     
+                     ##                                    ##  #               #        #          #                             #                    
+                      #                                      ###               #        #          #                              #                   
+                      #                                                        #        #          #                              #                   
+                      #                                                        #        #          #   #                           #                  
+                      #                                                        #        #          #   #          #                 #                 
+                      #                                                        #        #          #   #         # ##                #                
+                      #                                                        #        #         #    #         #   #                #               
+                      #                                                         #       #    ###  #    #         #    ##               #              
+                      #                                                         #       #       ####   #        #       #               #             
+                       #                                                        #       #         # #####       #      #                #             
+                       ##                                                        #      #         #    ##       #    ##                  #            
+                        #                                                        #      #         #    #        #   #                     #           
+                                                                                  #     #         #    #       #####                       #          
+                                                                                  #     #         #    #      ##                           #          
+                                                                                   #    #        ##    #       #                            #         
+        #                                                                           #   #              #       #                            #         
+         ##                                                                          #  #                   # #                             #         
+           #                                                                          # #                  #  #                              #        
+            ##                                                                         ##                  #   #                             #        
+              ##        ##                                                               #                #    #                             #        
+                ####   #  ##                                                             ###             #      #                             #       
+                    ###                                                                  #               #       ####     #                   #       
+                     # ####                                                              #              #            #####                    #       
+                    #      ##                                                            #             #    #                                 #       
+                   #         ##                                                          #             #    #                                 #       
+                  #            #                                                          #           #     #                                 #       
+                 #             #                                                          #           #     #                                 #       
+                  ##           #                                                          #           #      #                                 #      
+                    ##       ##                                                           #           #      #                                 #      
+                      ##    #                                                             #           #      #                                 #      
+                        #  #                                                               #          #      #                                 #      
+                         ##                                                                #          #       #                                #      
+                         # ##                                                              #          #       #     #                          #      
+                         #   ##                                                            #          #       #    #                           #      
+                        #      ##                                                           #         #        #   #                           #      
+                       #      ##                                                            #         #        #  #########                    #      
+                     ##     ##                                                              #         #        ### #       #                   #      
+                    #     ##                                                                #         #         #  #        ##                #       
+                 ###    ##                                                                   #        #         #   #         #               #       
+                 ###  ##                                                                     #        #         #   #         #               #       
+                    ##                                                                        #       #         #   #         #               #       
+                                                                                               #                #   ##       #                #       
+                                                                                                #               #     ##    ##               #        
+                                                                                                 #                      ####                 #        
+                                                                                                  #                                         #         
+                                                                                                   ##                                       #         
+                                                                                                     #                                     #          
+                                                                                                      #                                    #          
+                                                                                                       #                                  #           
+                                                                                                        ##                                #           
+                                                                                                          ##                             #            
+                            #                                                                               ##                           #            
+                            #                                                                                 ####                     ##             
+                            #                                                                                     ###                ##               
+                            #                                                                                        ################                 
+                            #                                                                                                                         
+                             #                                                                                                                        
+                             #                                                                                                                        
+                             #                                                                                                                        
+                             #                                                                                                                        
+                             #                                                                                                                        
+                             #                                                                                                                        
+                              #                                                                                                                       
+                              #                                                                                                                       
+                              #                                                                                                                       
+                              #                                                                                                                       
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                                                                                                                                      
+                                  /                                                                                                                    
+                                          #                                                                                                           
+                                                                                                                                                      
+
+fig 1end
+
+
+16pronounSoundsAfterStart
+-----------------------------
+
+
+Pronoun Sounds After the Start
+
+If a word has more pronouns appearing outside the start of the word—for example, “I am happy because of you”—then the extra pronoun sound cannot appear in the defining sound. You would say this by writing the first letter of whatever the defining sound was for the word, and then you would use whatever bridging sound is applicable to the vowel.
+
+For example, the sentence “I am happy because of you” would be translated as:
+
+tuk-kak: yerfs--to
+
+(Notice that the above sentence is yerfs--to and not yerfs--go. The reason for this is that the “you” needs to use the same sound as the defining sound.)
+
+
+
+17removingDefiningSounds
+-----------------------------
+
+Removing Defining Sounds
+
+If the defining sound is not needed because the words are not ambiguous without it—either because they do not form other words or because there are no pronoun sounds—then it is removed, and the first syllable of the next word needs to end in 'sh' to show that it is a new word.
+
+e.g.
+day
+stin-kif
+will become
+skifsh
+(Notice that both the s and sh sounds move onto the next word.)
+
+If a word has an s appearing at the end of a syllable, then it cannot have the 'sh' sound added to the end.
+
+e.g.
+tips-pu (sleep)
+
+Instead, another s is added to the front. If a sound has two 's' sounds in the first syllable, then you know the defining sound has been removed.
+
+spus = tips-pu
+
+This can only be done for normal words and cannot be done for large-syllable words, such as stuk-smleds, to prevent confusion.
+
+Obviously, words in the second form cannot have their defining sounds removed.
+tlips-pu
+cannot become spus because you would know the word is in its second form.
+
+However, there is still one more trick you can use. If the word is unrecognizable without its first hidden sounds and without its first sound, then you can remove those and replace them with 'sh' in front.
+
+e.g.
+'tips-pu' changes to 'shu'
+and
+'tik-a: fork--ya' (amor) changes to 'sha-fork'
+and
+'tif-kok: fon--ya' (pollo) changes to 'shok-fon'
+
+so
+'tlif-kok: fon--ya' would be
+'shlok-fon'
+
+Now, if an s appears at the start of the word, then you put the 'sh' sound at the start and end of the syllable.
+
+e.g.
+'stlif-kok' would be 'shloksh'
+
+Context is clearly important. Many times a pronoun can be dropped entirely if the context is enough, and therefore the defining sound with it can be dropped.
+
+e.g.
+tuk-skri = I am sad
+If the context is enough not to need the "I", you can just say
+skrish
+
+Lastly, remember that even though you removed the defining sound, all other suffix sounds need to agree with the defining sound.
+
+For example:
+you me sad
+I am sad because of you
+tuk-skri: yerfs--to
+shortened to
+skrish-yerfs: to--ya
+
+(Notice that it is 'to--ya' and not 'go--ya'. This is because it has to agree with the 't' of the defining sound, even when that defining sound has been removed.)
